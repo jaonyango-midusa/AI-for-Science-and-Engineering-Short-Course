@@ -32,3 +32,12 @@ Using a machine learning model developed for your project:
   2. What would need to be monitored after deployment.
   3. One limitation or risk that should be considered.
 - Save the notebook in your course-project GitHub repository and submit the notebook link on Google Classroom.
+
+ ### Additional Task: Deploy Your ML Model
+Now that you have evaluated and saved your trained model, take a step further and make it accessible to potential users.
+-Develop a simple, user-friendly interface that allows users to provide input data and obtain predictions from your trained model.
+-Deploy your model online using a suitable platform, such as Streamlit Community Cloud or Hugging Face Spaces.
+-Test your deployed tool using different input values to ensure that it works as intended.
+- Share the link to your deployed tool on Google Classroom.
+- Your tool does not need to be sophisticated. The objective is to make your machine learning model accessible and usable by someone without programming knowledge.
+Note: If you have already submitted the Week 10 assignment, you do not need to redo it. Simply complete this additional task and share the link to your deployed tool.
